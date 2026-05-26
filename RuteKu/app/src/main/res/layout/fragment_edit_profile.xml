@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="40dp">
+
+        <!-- FOTO PROFIL -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="@drawable/bg_circle_gray"
+                android:gravity="center"
+                android:text="◎"
+                android:textColor="@color/dark_text"
+                android:textSize="70sp" />
+
+            <TextView
+                android:id="@+id/btnChangePhoto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Ubah Foto Profil"
+                android:textColor="@color/blue_primary"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- FORM INFORMASI PRIBADI -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Informasi Pribadi"
+                    android:textColor="@color/dark_text"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    style="@style/FormLabel"
+                    android:text="Nama Lengkap" />
+
+                <EditText
+                    android:id="@+id/edtFullName"
+                    style="@style/FormInput"
+                    android:hint="Masukkan nama lengkap"
+                    android:inputType="textPersonName"
+                    android:text="User" />
+
+                <TextView
+                    style="@style/FormLabel"
+                    android:text="Email" />
+
+                <EditText
+                    android:id="@+id/edtEmail"
+                    style="@style/FormInput"
+                    android:hint="Masukkan email"
+                    android:inputType="textEmailAddress"
+                    android:text="user@example.com" />
+
+                <TextView
+                    style="@style/FormLabel"
+                    android:text="No. Telepon" />
+
+                <EditText
+                    android:id="@+id/edtPhone"
+                    style="@style/FormInput"
+                    android:hint="Masukkan nomor telepon"
+                    android:inputType="phone"
+                    android:text="+62 812 3456 7890" />
+
+                <TextView
+                    style="@style/FormLabel"
+                    android:text="Username" />
+
+                <EditText
+                    android:id="@+id/edtUsername"
+                    style="@style/FormInput"
+                    android:hint="Masukkan username"
+                    android:inputType="text"
+                    android:text="userganteng" />
+
+                <TextView
+                    style="@style/FormLabel"
+                    android:text="Lokasi" />
+
+                <EditText
+                    android:id="@+id/edtLocation"
+                    style="@style/FormInput"
+                    android:hint="Masukkan kota/lokasi"
+                    android:inputType="text"
+                    android:text="Jakarta, ID" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/btnSaveProfile"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="26dp"
+            android:backgroundTint="@color/blue_primary"
+            android:text="Simpan Perubahan"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnDeleteAccount"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_delete_outline"
+            android:gravity="center"
+            android:text="Hapus Akun"
+            android:textColor="#DC2626"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>
